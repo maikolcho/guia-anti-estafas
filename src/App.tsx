@@ -171,12 +171,17 @@ export default function App() {
       </main>
 
       <footer className="border-t-2 border-slate-200 bg-white py-5 px-4 sm:px-6">
-        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-sm sm:text-base text-slate-700">
-          <p className="font-bold text-slate-800">
-            Guía Anti-Estafas · Orientación sin inteligencia artificial.
-          </p>
-          <p>
-            Tus respuestas no se guardan ni se envían a ningún servidor.
+        <div className="max-w-5xl mx-auto space-y-2 text-[15px] sm:text-base text-slate-700">
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
+            <p className="font-bold text-slate-800">
+              Guía Anti-Estafas · Orientación sin inteligencia artificial.
+            </p>
+            <p>
+              Tus respuestas no se guardan ni se envían a ningún servidor.
+            </p>
+          </div>
+          <p className="text-[14px] sm:text-[15px] text-slate-700">
+            © 2026 Nelson Villalba. Todos los derechos reservados.
           </p>
         </div>
       </footer>
