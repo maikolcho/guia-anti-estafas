@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Guía Anti-Estafas">
+  <rect width="512" height="512" rx="108" fill="#1D4ED8" />
+  <path
+    d="M256 84L118 140v112c0 92 59 171 138 196 79-25 138-104 138-196V140L256 84z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M256 112L144 157v95c0 77 48 143 112 165 64-22 112-88 112-165v-95L256 112z"
+    fill="#1E3A8A"
+  />
+  <path
+    d="M234 316l-54-54 24-24 30 30 74-74 24 24-98 98z"
+    fill="#FBBF24"
+  />
+</svg>

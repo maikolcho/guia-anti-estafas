@@ -1,0 +1,6 @@
+{
+  "name": "Paso Seguro",
+  "description": "Guía sencilla y privada para reconocer señales habituales de engaño en mensajes, llamadas o solicitudes de dinero.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
